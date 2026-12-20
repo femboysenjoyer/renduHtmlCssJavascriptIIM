@@ -1,0 +1,129 @@
+.BoutonAccueil{
+    display: flex;
+    justify-content: start;
+}
+
+body{ /* couleur du fond du site */
+    background-color: rgb(14, 5, 45);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+body.light{ /* couleur du fond du site en Light Mode*/
+    background-color: rgb(95, 67, 198);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+h4{ /* textes explicatifs */
+    color: rgb(255, 255, 255);
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+    display: flex;
+    justify-content: center;
+}
+
+h4.light{ /* textes explicatifs en Light Mode */
+    color: black;
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+    display: flex;
+    justify-content: center;
+}
+
+h2{ /* couleur des sous titres */
+    color: rgb(33, 14, 207);
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+}
+
+h2.light{ /* couleur des sous titres en Light Mode*/
+    color: rgb(39, 12, 74);
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+}
+
+h1{ /* titre */
+    color: rgb(255, 255, 255);
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+}
+
+h1.light{ /* titre en Light Mode */
+    color: rgb(8, 0, 92);
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+}
+
+.InfoJeu2{
+    display: flex;
+    justify-content: space-between;
+}
+
+.InfoJeu1{
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.Titre{ /* centrage du titre */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: baseline;
+}
+
+#LightMode{
+
+    width: 90%;
+    height: 10%;
+    padding: 10px;
+    margin: 30px;
+
+}
+
+#statAlice{
+    display: none;
+}
+
+#statShizuki{
+    display: none;
+}
+
+#buttonPlacement{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+#titreAlice{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;    
+}
+
+#texteAlice{
+    color: rgb(255, 255, 255);
+    font-family: "Roboto Mono", monospace;
+    font-optical-sizing: auto;
+}
+
+#statAoko{
+    display: flex;
+    flex-direction: row;
+}
+
+#descAlice{
+    display: flex;
+    flex-direction: row;
+}
+
+#descShizuki{
+    display: flex;
+    flex-direction: row;
+}
